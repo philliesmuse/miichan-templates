@@ -6,3 +6,4 @@ note記事で紹介する、コピーして使えるテンプレを置いてい�
 - fukugyo-20man-template.md — 副業の所得を数える表（20万円ルール判定用）
 
 note: https://note.com/philliesmuse
+- [NISA枠の数え方表](nisa-waku-template.md) — 年間枠・使い残し・生涯枠の空きを分けて数える表（24本目）
