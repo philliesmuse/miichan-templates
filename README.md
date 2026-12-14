@@ -7,3 +7,4 @@ note記事で紹介する、コピーして使えるテンプレを置いてい�
 
 note: https://note.com/philliesmuse
 - [NISA枠の数え方表](nisa-waku-template.md) — 年間枠・使い残し・生涯枠の空きを分けて数える表（24本目）
+- [源泉徴収票4欄の転記表](gensen-choshuhyo-template.md) — 支払金額・給与所得控除後の金額・所得控除の額の合計額・源泉徴収税額を写す表
