@@ -9,3 +9,4 @@ note: https://note.com/philliesmuse
 - [NISA枠の数え方表](nisa-waku-template.md) — 年間枠・使い残し・生涯枠の空きを分けて数える表（24本目）
 - [源泉徴収票4欄の転記表](gensen-choshuhyo-template.md) — 支払金額・給与所得控除後の金額・所得控除の額の合計額・源泉徴収税額を写す表
 - [引き継ぎ5行メモとChatGPT依頼文](hikitsugi-5line-template.md) — 自分しか知らない1件を5行に絞る型と依頼文
+- [こどもNISA申し込む前の3点チェック表](kodomo-nisa-template.md) — 対象と枠・金融機関・出せない前提を申し込む前に確認する表（27本目）
