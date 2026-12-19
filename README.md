@@ -12,3 +12,5 @@ note: https://note.com/philliesmuse
 - [こどもNISA申し込む前の3点チェック表](kodomo-nisa-template.md) — 対象と枠・金融機関・出せない前提を申し込む前に確認する表（27本目）
 - [棚卸しシート＋依頼文3つ](tanaoroshi-template.md) — 今年の記録を集めて続ける・直す・やめるに分け、来年の目標3つを決める棚卸し（28本目）
 - [iDeCo掛金変更チェック表](ideco-checklist-template.md) — 区分・旧上限・新上限・締切・過ぎた場合のチェック表（2026-12-18）
+- 
+- [SKILL.md切り出しテンプレ](skill-note-publish-check-template.md)— 手順書から繰り返す作業を1つだけ切り出す実物と空の雛形（30本目）
