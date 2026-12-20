@@ -14,3 +14,4 @@ note: https://note.com/philliesmuse
 - [iDeCo掛金変更チェック表](ideco-checklist-template.md) — 区分・旧上限・新上限・締切・過ぎた場合のチェック表（2026-12-18）
 - 
 - [SKILL.md切り出しテンプレ](skill-note-publish-check-template.md)— 手順書から繰り返す作業を1つだけ切り出す実物と空の雛形（30本目）
+- [ふるさと納税の判定表と数える表](furusato-hantei-template.md)— 決済日・2,000円超・上限・ワンストップ5団体以内・申請書提出を判定して数える表（31本目）
