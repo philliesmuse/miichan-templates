@@ -16,3 +16,5 @@ note: https://note.com/philliesmuse
 - [SKILL.md切り出しテンプレ](skill-note-publish-check-template.md)— 手順書から繰り返す作業を1つだけ切り出す実物と空の雛形（30本目）
 - [ふるさと納税の判定表と数える表](furusato-hantei-template.md)— 決済日・2,000円超・上限・ワンストップ5団体以内・申請書提出を判定して数える表（31本目）
 - [青色申告の判定表](aoiro-hantei-template.md)— 青色申告できるかどうかを判定する表（32本目）
+
+- [医療費控除の判定テンプレ](iryohi-hantei-template.md)— 医療費控除の判定テンプレ（33本目）
