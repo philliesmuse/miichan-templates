@@ -18,3 +18,4 @@ note: https://note.com/philliesmuse
 - [青色申告の判定表](aoiro-hantei-template.md)— 青色申告できるかどうかを判定する表（32本目）
 
 - [医療費控除の判定テンプレ](iryohi-hantei-template.md)— 医療費控除の判定テンプレ（33本目）
+- [2027年の目標を最初の4週間に分けるテンプレート](mokuhyo-4weeks-template.md)
