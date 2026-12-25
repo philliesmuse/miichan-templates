@@ -20,3 +20,5 @@ note: https://note.com/philliesmuse
 - [医療費控除の判定テンプレ](iryohi-hantei-template.md)— 医療費控除の判定テンプレ（33本目）
 - [2027年の目標を最初の4週間に分けるテンプレート](mokuhyo-4weeks-template.md)
 - [CLAUDE.mdの置き場所判定テンプレ](claude-md-judge-template.md)— 指示をどこに書くか判定3つで決め、手順5つでCLAUDE.mdを書くテンプレ
+
+- [売上・経費の判定テンプレート](uriage-hantei-template.md) — 12月31日の判定3つと仕分け表（36本目）
