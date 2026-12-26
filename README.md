@@ -22,3 +22,5 @@ note: https://note.com/philliesmuse
 - [CLAUDE.mdの置き場所判定テンプレ](claude-md-judge-template.md)— 指示をどこに書くか判定3つで決め、手順5つでCLAUDE.mdを書くテンプレ
 
 - [売上・経費の判定テンプレート](uriage-hantei-template.md) — 12月31日の判定3つと仕分け表（36本目）
+
+- [社会保険料の判定テンプレート](shakai-hoken-hantei-template.md) — 12月31日の判定3つで社会保険料控除を判定する表（37本目）
