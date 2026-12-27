@@ -24,3 +24,5 @@ note: https://note.com/philliesmuse
 - [売上・経費の判定テンプレート](uriage-hantei-template.md) — 12月31日の判定3つと仕分け表（36本目）
 
 - [社会保険料の判定テンプレート](shakai-hoken-hantei-template.md) — 12月31日の判定3つで社会保険料控除を判定する表（37本目）
+
+- [振り返り判定テンプレート](furikaeri-hantei-template.md) — PV順とスキ順を分けて並べ、来年の柱配分を1つ決める表（38本目）
