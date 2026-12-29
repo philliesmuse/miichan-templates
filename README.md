@@ -28,3 +28,5 @@ note: https://note.com/philliesmuse
 - [振り返り判定テンプレート](furikaeri-hantei-template.md) — PV順とスキ順を分けて並べ、来年の柱配分を1つ決める表（38本目）
 
 - [skill-hantei-template.md](skill-hantei-template.md) — SKILL.md判定表とdescription記入例
+
+- [判定4つテンプレ](hantei4-template.md) — 12月31日まであと2日、年を越すと動かせない判定4つの表（40本目）
