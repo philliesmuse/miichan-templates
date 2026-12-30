@@ -30,3 +30,5 @@ note: https://note.com/philliesmuse
 - [skill-hantei-template.md](skill-hantei-template.md) — SKILL.md判定表とdescription記入例
 
 - [判定4つテンプレ](hantei4-template.md) — 12月31日まであと2日、年を越すと動かせない判定4つの表（40本目）
+
+- [claude-3days-template.md](claude-3days-template.md) — 休みの3日でClaude Codeを触る順序と判定3つのテンプレ
