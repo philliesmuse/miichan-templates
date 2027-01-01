@@ -34,3 +34,5 @@ note: https://note.com/philliesmuse
 - [claude-3days-template.md](claude-3days-template.md) — 休みの3日でClaude Codeを触る順序と判定3つのテンプレ
 
 - [first-week-hantei-template.md](first-week-hantei-template.md) — 2027年に副業を始める最初の一週間の7日判定表
+
+- [青色申告2027年分 判定表テンプレート](aoiro-hantei-template.md) — 最大75万円、判定3つの表（43本目）
