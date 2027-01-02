@@ -36,3 +36,5 @@ note: https://note.com/philliesmuse
 - [first-week-hantei-template.md](first-week-hantei-template.md) — 2027年に副業を始める最初の一週間の7日判定表
 
 - [青色申告2027年分 判定表テンプレート](aoiro-hantei-template.md) — 最大75万円、判定3つの表（43本目）
+
+- [Claude Codeアドバイザー判定表](advisor-hantei-template.md)— アドバイザーは1月5日でオフ、利用枠2倍は1月4日9時まで、私の設定は大丈夫か判定3つで確かめる表（44本目）
